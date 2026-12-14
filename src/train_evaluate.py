@@ -45,10 +45,8 @@ COLORS = {"KNN": "#257de0", "Logistic Regression": "#f47230",
           "Random Forest": "#00b894"}
 plt.rcParams.update({"figure.dpi": 130, "axes.spines.top": False,
                      "axes.spines.right": False, "font.size": 9})
-# Silence library notices that do not affect results: scikit-learn 1.8+
-# deprecation of `penalty`, and undefined precision for grid points that
-# predict no churners at all (e.g. very strong regularisation, C=0.001).
-warnings.filterwarnings("ignore", category=FutureWarning)
+# Silence a library notice that does not affect results: undefined precision
+# for grid points that predict no churners at all (e.g. C=0.001).
 warnings.filterwarnings("ignore", message=".*ill-defined.*")
 CV = StratifiedKFold(n_splits=5, shuffle=True, random_state=RANDOM_STATE)
 
@@ -129,7 +127,9 @@ def build_models(numeric, categorical):
             "pipe": Pipeline([("prep", scaled),
                               ("clf", LogisticRegression(max_iter=5000))]),
             "grid": {"clf__C": [0.001, 0.01, 0.1, 1, 10, 100],
-                     "clf__penalty": ["l1", "l2"],
+                     # l1_ratio 1 = L1 (lasso), 0 = L2 (ridge); newer
+                     # scikit-learn replaced the old `penalty` option
+                     "clf__l1_ratio": [1.0, 0.0],
                      "clf__solver": ["liblinear"],
                      "clf__class_weight": [None, "balanced"]},
         },
