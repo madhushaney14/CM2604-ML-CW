@@ -112,7 +112,7 @@ def main():
     tests = []
     for col in numeric:
         a, b = df.loc[df[TARGET] == 0, col], df.loc[df[TARGET] == 1, col]
-        u, p = stats.mannwhitneyu(a, b)
+        p = stats.mannwhitneyu(a, b).pvalue
         tests.append({"feature": col, "test": "Mann-Whitney U",
                       "median_stay": a.median(), "median_churn": b.median(),
                       "p_value": p})
@@ -121,7 +121,7 @@ def main():
     rate_rows = []
     for col in categorical:
         ct = pd.crosstab(df[col], df[TARGET])
-        chi2, p, dof, _ = stats.chi2_contingency(ct)
+        chi2, p, _, _ = stats.chi2_contingency(ct)
         n = ct.values.sum()
         cramers_v = np.sqrt(chi2 / (n * (min(ct.shape) - 1)))
         tests.append({"feature": col, "test": "Chi-square",
