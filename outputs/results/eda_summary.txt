@@ -1,0 +1,9 @@
+Raw shape: (7043, 21)
+Duplicate customerIDs: 0
+Blank TotalCharges values: 11
+Null values (pandas): 0
+Prepared shape: (7043, 27)
+Rows identical once ID removed (kept): 22
+Class counts (0=stay,1=churn): {0: 5174, 1: 1869}
+Churn rate: 0.2654
+PCA variance PC1+PC2: 0.385

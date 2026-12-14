@@ -1,0 +1,10 @@
+feature_set,model,n_features,cv_f1_mean,cv_f1_std
+Original features (incl. gender),KNN,19,0.6034,0.0234
+Original features (incl. gender),Logistic Regression,19,0.6333,0.0178
+Original features (incl. gender),Random Forest,19,0.6351,0.0167
+Original + engineered (incl. gender),KNN,25,0.5989,0.0269
+Original + engineered (incl. gender),Logistic Regression,25,0.6312,0.0185
+Original + engineered (incl. gender),Random Forest,25,0.6365,0.0167
+"Original + engineered, gender removed (final)",KNN,24,0.6027,0.0272
+"Original + engineered, gender removed (final)",Logistic Regression,24,0.632,0.0181
+"Original + engineered, gender removed (final)",Random Forest,24,0.6382,0.017

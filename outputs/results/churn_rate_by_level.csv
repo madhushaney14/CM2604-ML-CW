@@ -1,0 +1,45 @@
+feature,level,churn_rate,count
+gender,Female,0.2692,3488
+gender,Male,0.2616,3555
+SeniorCitizen,No,0.2361,5901
+SeniorCitizen,Yes,0.4168,1142
+Partner,No,0.3296,3641
+Partner,Yes,0.1966,3402
+Dependents,No,0.3128,4933
+Dependents,Yes,0.1545,2110
+PhoneService,No,0.2493,682
+PhoneService,Yes,0.2671,6361
+MultipleLines,No,0.2502,4072
+MultipleLines,Yes,0.2861,2971
+InternetService,DSL,0.1896,2421
+InternetService,Fiber optic,0.4189,3096
+InternetService,No,0.074,1526
+OnlineSecurity,No,0.3133,5024
+OnlineSecurity,Yes,0.1461,2019
+OnlineBackup,No,0.2917,4614
+OnlineBackup,Yes,0.2153,2429
+DeviceProtection,No,0.2865,4621
+DeviceProtection,Yes,0.225,2422
+TechSupport,No,0.3119,4999
+TechSupport,Yes,0.1517,2044
+StreamingTV,No,0.2433,4336
+StreamingTV,Yes,0.3007,2707
+StreamingMovies,No,0.2438,4311
+StreamingMovies,Yes,0.2994,2732
+Contract,Month-to-month,0.4271,3875
+Contract,One year,0.1127,1473
+Contract,Two year,0.0283,1695
+PaperlessBilling,No,0.1633,2872
+PaperlessBilling,Yes,0.3357,4171
+PaymentMethod,Bank transfer (automatic),0.1671,1544
+PaymentMethod,Credit card (automatic),0.1524,1522
+PaymentMethod,Electronic check,0.4529,2365
+PaymentMethod,Mailed check,0.1911,1612
+TenureGroup,0-12,0.4744,2186
+TenureGroup,13-24,0.2871,1024
+TenureGroup,25-48,0.2039,1594
+TenureGroup,49-72,0.0951,2239
+AutoPayment,No,0.3467,3977
+AutoPayment,Yes,0.1598,3066
+NewMonthToMonth,No,0.1674,5049
+NewMonthToMonth,Yes,0.5135,1994

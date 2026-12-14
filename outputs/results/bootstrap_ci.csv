@@ -1,0 +1,4 @@
+model,f1_low,f1_high,roc_auc_low,roc_auc_high
+KNN,0.5475,0.6331,0.82,0.8635
+Logistic Regression,0.5787,0.6484,0.8267,0.8692
+Random Forest,0.6016,0.6765,0.8243,0.8671

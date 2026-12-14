@@ -1,0 +1,13 @@
+model,attribute,group,n,actual_churn,predicted_churn,recall,false_positive_rate
+KNN,gender,Male,722,0.2507,0.2327,0.5635,0.122
+KNN,gender,Female,687,0.2809,0.2373,0.5544,0.1134
+KNN,SeniorCitizen,No,1187,0.2325,0.203,0.5435,0.0999
+KNN,SeniorCitizen,Yes,222,0.4414,0.4054,0.602,0.25
+Logistic Regression,gender,Male,722,0.2507,0.4141,0.8011,0.2847
+Logistic Regression,gender,Female,687,0.2809,0.4221,0.7824,0.2814
+Logistic Regression,SeniorCitizen,No,1187,0.2325,0.3639,0.7391,0.2503
+Logistic Regression,SeniorCitizen,Yes,222,0.4414,0.7072,0.9388,0.5242
+Random Forest,gender,Male,722,0.2507,0.3712,0.779,0.2348
+Random Forest,gender,Female,687,0.2809,0.3726,0.7617,0.2206
+Random Forest,SeniorCitizen,No,1187,0.2325,0.3252,0.7319,0.202
+Random Forest,SeniorCitizen,Yes,222,0.4414,0.6216,0.8776,0.4194

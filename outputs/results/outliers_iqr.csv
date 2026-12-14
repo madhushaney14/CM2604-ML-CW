@@ -1,0 +1,8 @@
+feature,q1,q3,iqr,outliers,skew
+tenure,9.0,55.0,46.0,0,0.24
+MonthlyCharges,35.5,89.85,54.35,0,-0.221
+TotalCharges,398.55,3786.6,3388.05,0,0.963
+NumServices,2.0,6.0,4.0,0,0.222
+NumProtection,0.0,2.0,2.0,0,0.625
+AvgMonthlySpend,35.935,90.174,54.239,0,-0.21
+ChargeIncrease,-1.159,1.146,2.305,533,-0.158
