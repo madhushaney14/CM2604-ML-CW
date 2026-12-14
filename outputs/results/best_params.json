@@ -7,7 +7,7 @@
   "Logistic Regression": {
     "C": 1,
     "class_weight": "balanced",
-    "penalty": "l1",
+    "l1_ratio": 1.0,
     "solver": "liblinear"
   },
   "Random Forest": {

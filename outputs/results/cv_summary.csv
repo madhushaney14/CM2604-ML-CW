@@ -1,4 +1,4 @@
 model,combinations,cv_f1_mean,cv_f1_std,cv_roc_auc_mean,cv_recall_mean,cv_precision_mean,train_f1_mean,search_seconds
-KNN,200,0.6027,0.0272,0.8432,0.5572,0.6571,0.6053,445.5
-Logistic Regression,24,0.6322,0.0183,0.8493,0.804,0.521,0.6376,14.6
-Random Forest,180,0.6382,0.017,0.8446,0.7505,0.5553,0.7226,1091.5
+KNN,200,0.6027,0.0272,0.8432,0.5572,0.6571,0.6053,496.6
+Logistic Regression,24,0.6322,0.0182,0.8493,0.804,0.521,0.6374,15.3
+Random Forest,180,0.6382,0.017,0.8446,0.7505,0.5553,0.7226,1150.2
