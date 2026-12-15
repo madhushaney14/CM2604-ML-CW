@@ -54,7 +54,7 @@ python train_evaluate.py   # about 30 minutes on 2 CPU cores (Random Forest grid
 ```
 
 All randomness is fixed with `random_state=42`, so results are reproducible.
-Developed with Python 3.13 and scikit-learn 1.9.
+Results were produced with Python 3.13 and the exact library versions pinned in `requirements.txt`; newer versions may change results slightly.
 
 ## Dataset
 
