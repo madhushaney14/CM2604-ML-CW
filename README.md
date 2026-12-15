@@ -22,7 +22,7 @@ and Random Forest, each in three experimental settings:
 | Logistic Regression | C: threshold 0.57 | 0.550 | 0.751 | 0.635 | 0.848 | 0.667 |
 | Random Forest | A: default | 0.629 | 0.516 | 0.567 | 0.823 | 0.621 |
 | Random Forest | B: tuned | 0.550 | 0.770 | 0.641 | 0.846 | 0.652 |
-| Random Forest | C: threshold 0.51 | 0.561 | 0.759 | 0.646 | 0.846 | 0.652 |
+| Random Forest | C: threshold 0.51 | 0.561 | 0.759 | 0.645 | 0.846 | 0.652 |
 
 Tuned Random Forest has the best F1 (Setting B 95% bootstrap CI 0.602-0.677)
 and makes significantly fewer errors than tuned Logistic Regression
