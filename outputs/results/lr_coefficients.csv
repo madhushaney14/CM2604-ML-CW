@@ -1,35 +1,35 @@
 ,0
-InternetService_No,-1.2346054612952517
-Contract_Two year,-1.1250809447031562
-TotalCharges,-0.7612533783658421
-PhoneService_Yes,-0.6161662785469388
-TenureGroup_0-12,-0.47281795430761625
-NumProtection,-0.41952190952373897
-OnlineSecurity_Yes,-0.3543063528320946
-InternetService_DSL,-0.33914735617077985
-TechSupport_Yes,-0.2781047438820184
-Dependents_Yes,-0.2010344285268699
-Contract_One year,-0.1539257920639808
-OnlineBackup_Yes,-0.1387316676213517
-tenure,-0.12159611297207609
-PaymentMethod_Mailed check,-0.03441343514802812
-ChargeIncrease,-0.03167695558811932
-TenureGroup_25-48,-0.017056137487778768
-PaymentMethod_Bank transfer (automatic),-0.01050619873716616
-PaymentMethod_Credit card (automatic),0.0
+InternetService_No,-1.2385786908461545
+Contract_Two year,-1.1393723913782294
+TotalCharges,-0.7612275112648491
+PhoneService_Yes,-0.6161603243235637
+TenureGroup_0-12,-0.47277238040608827
+NumProtection,-0.4194845170263292
+OnlineSecurity_Yes,-0.3543890739726969
+InternetService_DSL,-0.34320214347385086
+TechSupport_Yes,-0.2781247815076076
+Dependents_Yes,-0.2010265794897411
+Contract_One year,-0.16820061373431303
+OnlineBackup_Yes,-0.138768164099625
+tenure,-0.12159853815431014
+PaymentMethod_Mailed check,-0.1028041672953391
+AutoPayment_Yes,-0.06835969322549462
+ChargeIncrease,-0.03167556494410979
+TenureGroup_25-48,-0.017067379557848376
+PaymentMethod_Bank transfer (automatic),-0.010537941127104825
 TenureGroup_13-24,0.0
-StreamingTV_Yes,0.0
+PaymentMethod_Credit card (automatic),0.0
 MonthlyCharges,0.0
 MultipleLines_Yes,0.0
 TenureGroup_49-72,0.0
+StreamingTV_Yes,0.0
 DeviceProtection_Yes,0.0
-AutoPayment_Yes,0.0
-StreamingMovies_Yes,0.024367410569647953
-Partner_Yes,0.042326744445438054
-SeniorCitizen_Yes,0.15208248756943782
-PaperlessBilling_Yes,0.3400391112621699
-PaymentMethod_Electronic check,0.357248085751849
-Contract_Month-to-month,0.5268155882097386
-NewMonthToMonth_Yes,0.5375798522176253
-InternetService_Fiber optic,0.7388390742291894
-NumServices,0.8463074832651225
+StreamingMovies_Yes,0.024395792229493472
+Partner_Yes,0.042325600983321214
+SeniorCitizen_Yes,0.1520761488338062
+PaymentMethod_Electronic check,0.2888493569300105
+PaperlessBilling_Yes,0.3400463883344328
+Contract_Month-to-month,0.5125710256660809
+NewMonthToMonth_Yes,0.5375157803408028
+InternetService_Fiber optic,0.7347591965864402
+NumServices,0.8462949463741701
