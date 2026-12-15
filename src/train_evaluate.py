@@ -125,7 +125,8 @@ def build_models(numeric, categorical):
         },
         "Logistic Regression": {
             "pipe": Pipeline([("prep", scaled),
-                              ("clf", LogisticRegression(max_iter=5000))]),
+                              ("clf", LogisticRegression(
+                                  max_iter=5000, random_state=RANDOM_STATE))]),
             "grid": {"clf__C": [0.001, 0.01, 0.1, 1, 10, 100],
                      # l1_ratio 1 = L1 (lasso), 0 = L2 (ridge); newer
                      # scikit-learn replaced the old `penalty` option
