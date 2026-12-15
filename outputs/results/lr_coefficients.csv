@@ -1,21 +1,21 @@
 ,0
-InternetService_No,-1.4439355346870755
-Contract_Two year,-1.0025486144523328
-TotalCharges,-0.7612271952129135
-PhoneService_Yes,-0.6161362875439031
-InternetService_DSL,-0.5485237192432653
-TenureGroup_0-12,-0.47292252863830503
-NumProtection,-0.41958867290366003
-OnlineSecurity_Yes,-0.35429312580197037
-TechSupport_Yes,-0.2780677089868995
-Dependents_Yes,-0.20100923105939783
-OnlineBackup_Yes,-0.13865545358997544
-tenure,-0.12161794646465514
-PaymentMethod_Mailed check,-0.03436704874568048
-ChargeIncrease,-0.031674700653023635
-Contract_One year,-0.03141657203176498
-TenureGroup_25-48,-0.017019604917984182
-PaymentMethod_Bank transfer (automatic),-0.010475448853517491
+InternetService_No,-1.2346054612952517
+Contract_Two year,-1.1250809447031562
+TotalCharges,-0.7612533783658421
+PhoneService_Yes,-0.6161662785469388
+TenureGroup_0-12,-0.47281795430761625
+NumProtection,-0.41952190952373897
+OnlineSecurity_Yes,-0.3543063528320946
+InternetService_DSL,-0.33914735617077985
+TechSupport_Yes,-0.2781047438820184
+Dependents_Yes,-0.2010344285268699
+Contract_One year,-0.1539257920639808
+OnlineBackup_Yes,-0.1387316676213517
+tenure,-0.12159611297207609
+PaymentMethod_Mailed check,-0.03441343514802812
+ChargeIncrease,-0.03167695558811932
+TenureGroup_25-48,-0.017056137487778768
+PaymentMethod_Bank transfer (automatic),-0.01050619873716616
 PaymentMethod_Credit card (automatic),0.0
 TenureGroup_13-24,0.0
 StreamingTV_Yes,0.0
@@ -24,12 +24,12 @@ MultipleLines_Yes,0.0
 TenureGroup_49-72,0.0
 DeviceProtection_Yes,0.0
 AutoPayment_Yes,0.0
-StreamingMovies_Yes,0.024376666449102555
-Partner_Yes,0.0423410641218353
-SeniorCitizen_Yes,0.15209147709248033
-PaperlessBilling_Yes,0.34005931562529274
-PaymentMethod_Electronic check,0.3573014271204463
-InternetService_Fiber optic,0.5294082821176647
-NewMonthToMonth_Yes,0.5377019377161566
-Contract_Month-to-month,0.6493000057862593
-NumServices,0.8463451390217837
+StreamingMovies_Yes,0.024367410569647953
+Partner_Yes,0.042326744445438054
+SeniorCitizen_Yes,0.15208248756943782
+PaperlessBilling_Yes,0.3400391112621699
+PaymentMethod_Electronic check,0.357248085751849
+Contract_Month-to-month,0.5268155882097386
+NewMonthToMonth_Yes,0.5375798522176253
+InternetService_Fiber optic,0.7388390742291894
+NumServices,0.8463074832651225
